@@ -44,8 +44,8 @@ const gradientAnimation = `${gradientMove} 8s linear infinite`;
 const droneModels = {
   krok: { id: 'krok', name: 'KROK', nameUk: 'КРОК', slug: 'krok' },
   kortyk: { id: 'kortyk', name: 'KORTYK', nameUk: 'КОРТИК', slug: 'kortyk' },
-  garpun: { id: 'garpun', name: 'GARPUN', nameUk: 'ГАРПУН', slug: 'garpun' },
-  kibec: { id: 'kibec', name: 'KIBEC', nameUk: 'КІБЕЦЬ', slug: 'kibec' }
+  argon: { id: 'argon', name: 'ARGON', nameUk: 'АРГОН', slug: 'argon' },
+  chur: { id: 'chur', name: 'CHUR', nameUk: 'ЧУР', slug: 'chur' }
 };
 
 type TabType = 'specifications' | 'photos' | 'videos';
@@ -354,7 +354,7 @@ export const LandingPage3 = () => {
                     leftIcon={<FiFileText />}
                     _hover={{ transform: 'translateY(-2px)' }}
                   >
-                    {t('sidebar.barbosDocs')}
+                    {t('sidebar.argonDocs')}
                   </MenuButton>
                   <MenuList bg="rgba(4, 13, 24, 0.9)" borderColor="rgba(74, 144, 226, 0.3)">
                     <MenuItem 
@@ -397,7 +397,7 @@ export const LandingPage3 = () => {
                     leftIcon={<FiFileText />}
                     _hover={{ transform: 'translateY(-2px)' }}
                   >
-                    {t('sidebar.kibecDocs')}
+                    {t('sidebar.churDocs')}
                   </MenuButton>
                   <MenuList bg="rgba(4, 13, 24, 0.9)" borderColor="rgba(74, 144, 226, 0.3)">
                     <MenuItem 
@@ -645,14 +645,14 @@ export const LandingPage3 = () => {
                   size="lg"
                   py={6}
                 >
-                  {t('sidebar.barbosDocs')}
+                  {t('sidebar.argonDocs')}
                 </MenuButton>
                 <MenuList bg="rgba(4, 13, 24, 0.9)" borderColor="rgba(74, 144, 226, 0.3)">
                   <MenuItem 
                     icon={<FiFileText />}
                     bg="rgba(4, 13, 24, 0.9)"
                     _hover={{ bg: "rgba(74, 144, 226, 0.2)" }}
-                    onClick={() => openContentModal('garpun', 'specifications')}
+                    onClick={() => openContentModal('argon', 'specifications')}
                   >
                     {t('menu.techDocs')}
                   </MenuItem>
@@ -660,7 +660,7 @@ export const LandingPage3 = () => {
                     icon={<FiImage />}
                     bg="rgba(4, 13, 24, 0.9)"
                     _hover={{ bg: "rgba(74, 144, 226, 0.2)" }}
-                    onClick={() => openContentModal('garpun', 'photos')}
+                    onClick={() => openContentModal('argon', 'photos')}
                   >
                     {t('menu.photos')}
                   </MenuItem>
@@ -668,7 +668,7 @@ export const LandingPage3 = () => {
                     icon={<FiVideo />}
                     bg="rgba(4, 13, 24, 0.9)"
                     _hover={{ bg: "rgba(74, 144, 226, 0.2)" }}
-                    onClick={() => openContentModal('garpun', 'videos')}
+                    onClick={() => openContentModal('argon', 'videos')}
                   >
                     {t('menu.videos')}
                   </MenuItem>
@@ -692,14 +692,14 @@ export const LandingPage3 = () => {
                   size="lg"
                   py={6}
                 >
-                  {t('sidebar.kibecDocs')}
+                  {t('sidebar.churDocs')}
                 </MenuButton>
                 <MenuList bg="rgba(4, 13, 24, 0.9)" borderColor="rgba(74, 144, 226, 0.3)">
                   <MenuItem 
                     icon={<FiFileText />}
                     bg="rgba(4, 13, 24, 0.9)"
                     _hover={{ bg: "rgba(74, 144, 226, 0.2)" }}
-                    onClick={() => openContentModal('kibec', 'specifications')}
+                    onClick={() => openContentModal('chur', 'specifications')}
                   >
                     {t('menu.techDocs')}
                   </MenuItem>
@@ -707,7 +707,7 @@ export const LandingPage3 = () => {
                     icon={<FiImage />}
                     bg="rgba(4, 13, 24, 0.9)"
                     _hover={{ bg: "rgba(74, 144, 226, 0.2)" }}
-                    onClick={() => openContentModal('kibec', 'photos')}
+                    onClick={() => openContentModal('chur', 'photos')}
                   >
                     {t('menu.photos')}
                   </MenuItem>
@@ -715,7 +715,7 @@ export const LandingPage3 = () => {
                     icon={<FiVideo />}
                     bg="rgba(4, 13, 24, 0.9)"
                     _hover={{ bg: "rgba(74, 144, 226, 0.2)" }}
-                    onClick={() => openContentModal('kibec', 'videos')}
+                    onClick={() => openContentModal('chur', 'videos')}
                   >
                     {t('menu.videos')}
                   </MenuItem>
