@@ -47,17 +47,17 @@ const translations: Translations = {
     en: '"KORTYK"',
     uk: '"КОРТИК"'
   },
-  'sidebar.barbosDocs': {
-    en: '"GARPUN"',
-    uk: '"ГАРПУН"'
+  'sidebar.argonDocs': {
+    en: '"ARGON"',
+    uk: '"АРГОН"'
   },
   'sidebar.krokDocs': {
     en: '"KROK"',
     uk: '"КРОК"'
   },
-  'sidebar.kibecDocs': {
-    en: '"KIBEC"',
-    uk: '"КІБЕЦЬ"'
+  'sidebar.churDocs': {
+    en: '"CHUR"',
+    uk: '"ЧУР"'
   },
   'sidebar.commandCenter': {
     en: 'COMMAND CENTER:',

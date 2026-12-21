@@ -58,8 +58,8 @@ import type { ContentItem } from '../../hooks/useFirebaseContent';
 const droneModels = [
   { id: 'krok', name: 'KROK', nameUk: 'КРОК' },
   { id: 'kortyk', name: 'KORTYK', nameUk: 'КОРТИК' },
-  { id: 'garpun', name: 'GARPUN', nameUk: 'ГАРПУН' },
-  { id: 'kibec', name: 'KIBEC', nameUk: 'КІБЕЦЬ' }
+  { id: 'argon', name: 'ARGON', nameUk: 'АРГОН' },
+  { id: 'chur', name: 'CHUR', nameUk: 'ЧУР' }
 ];
 
 export const AdminDashboard = () => {
